@@ -1,0 +1,53 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "COMB_STOREKIT_CONFIG",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "COMB_PRO_GROUP",
+      "localizations" : [],
+      "name" : "Comb Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "comb_pro_monthly_id",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited statement scans, every cancel script, month-over-month price-hike tracking, cross-statement duplicate detection, and PDF/CSV export.",
+              "displayName" : "Comb Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "comb_pro_monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Comb Pro Monthly",
+          "subscriptionGroupID" : "COMB_PRO_GROUP",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
